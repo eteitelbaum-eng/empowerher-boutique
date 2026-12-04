@@ -135,3 +135,12 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:28px clamp(20
 .join-form .btn{border:0;font:inherit;font-weight:800;cursor:pointer;justify-self:start}.join-form .btn:disabled{opacity:.6;cursor:wait}.join-status{margin:0;font-weight:700;color:var(--hot)}.join-status.error{color:#b42318}.join-honey{position:absolute;left:-9999px}
 @media (max-width:1000px){.join-panel{grid-template-columns:1fr}}
 @media (max-width:720px){.join-row{grid-template-columns:1fr}.join-form .btn{justify-self:stretch}}
+
+.october { background: var(--blush); }
+.october-stations, .october-photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25rem; }
+.october-stations article { padding: 1.5rem; border-radius: var(--radius); background: white; }
+.october-stations h3 { color: var(--purple); margin-top: 0; }
+.october-gallery { margin: 2rem 0; }
+.october-photos img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 1.25rem; }
+.october-gallery figcaption { margin-top: .75rem; }
+@media (max-width: 700px) { .october-stations { grid-template-columns: 1fr; } .october-photos { gap: .45rem; } }
